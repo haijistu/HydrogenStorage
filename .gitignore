@@ -1,0 +1,25 @@
+# Bulk source data and downloaded reference materials
+/resources/raw/
+/resources/downloads/
+/stages/05_数据集/outputs/raw/
+
+# Model artifacts and local runs
+/stages/06_建模与验证/outputs/checkpoints/
+/stages/06_建模与验证/outputs/runs/
+*.ckpt
+*.safetensors
+
+# Local archives and workbench exports
+/archive/*.zip
+/exports/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Office and Windows files
+~$*
+Thumbs.db
+Desktop.ini
